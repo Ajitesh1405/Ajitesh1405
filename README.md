@@ -13,7 +13,7 @@
 
 ## 🧭 About Me
 
-- 🛠️ **Backend Engineer** with **5 years** of experience building scalable, production-grade systems for global enterprise clients including **BCG** and **UK-based platforms**.
+- 🛠️ **Backend Engineer** with **5+ years** of experience building scalable, production-grade systems for global enterprise clients including **BCG** and **UK-based platforms**.
 - ⚙️ Specialized in **Node.js**, **NestJS**, and **microservices architecture**, with deep ownership of end-to-end backend delivery across **ERP**, **survey**, and **real-time** platforms.
 - 🔐 Strong in **high-performance REST APIs**, **optimized SQL systems**, and **secure RBAC-driven architectures** on **AWS** and **Azure**.
 - 🤖 Actively focused on **AI-powered backend engineering** — integrating **OpenAI APIs**, **LangChain**, **RAG pipelines**, and **agentic workflows** into intelligent, context-aware systems.
