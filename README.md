@@ -14,7 +14,7 @@
 ## 🧭 About Me
 
 - 🛠️ **Backend Engineer** with **5+ years** of experience building scalable, production-grade systems for global enterprise clients including **BCG** and **UK-based platforms**.
-- ⚙️ Specialized in **Node.js**, **NestJS**, and **microservices architecture**, with deep ownership of end-to-end backend delivery across **ERP**, **survey**, and **real-time** platforms.
+- ⚙️ Specialized in **Node.js**, **NestJS**, and **microservices architecture**, with working proficiency in **Python** for scripting, automation, and AI/LLM tooling, and deep ownership of end-to-end backend delivery across **ERP**, **survey**, and **real-time** platforms.
 - 🔐 Strong in **high-performance REST APIs**, **optimized SQL systems**, and **secure RBAC-driven architectures** on **AWS** and **Azure**.
 - 🤖 Actively focused on **AI-powered backend engineering** — integrating **OpenAI APIs**, **LangChain**, **RAG pipelines**, and **agentic workflows** into intelligent, context-aware systems.
 - 📍 Based in **Noida, India**.
@@ -72,6 +72,27 @@
 
 ---
 
+## 💎 Professional Projects (Client Work)
+
+> Production-grade systems delivered for global enterprise clients across ERP, survey, real-time, and AI platforms.
+
+- 🏢 **Praxis Pro** — *Client: SPNX Consulting* &nbsp;`Sole Backend Owner`
+  - Enterprise ERP/EMS platform. Architected scalable SQL Server schemas across 4 modules, RBAC-secured backend systems, and AWS-based CI/CD release cycles with high availability.
+- 📊 **Survey Management System** — *Client: BCG*
+  - Configurable survey engine with dynamic branching, conditional workflows, and analytics aggregation; adopted enterprise-wide across multiple BCG teams.
+- 🌐 **Infogain Engagement** — *Client: Infogain*
+  - Delivered backend services and REST APIs as part of enterprise client delivery. _<!-- TODO: add specific modules, scope, and tech for this engagement -->_
+- 🏠 **Fluid Ideas** — *Client: UK Real Estate Platform*
+  - REST APIs and normalized data models powering multi-location property and pricing systems, built for scale and maintainability over growing datasets.
+- 🤖 **AI Chatbot & LLM Integrations** — *Client: SPNX Consulting*
+  - Production chatbot backends with context tracking, session management, and logging; agentic **LangChain** workflows for multi-step reasoning, tool usage, and memory orchestration.
+- 👥 **Hikinjo** — *Client: VectoScalar*
+  - Backend services for a real-time, transaction-driven **community platform** — posts, offers, payments, and notifications.
+- 🗂️ **Aspire** — *Client: VectoScalar*
+  - Secure ESS & feedback APIs (timesheet, leave, payroll) handling multi-country compliance and complex policy workflows across timezones.
+
+---
+
 ## 💼 Experience Highlights
 
 - **SPNX Consulting Pvt. Ltd.** — *Software Engineer* (Oct 2023 – Present)
@@ -96,7 +117,7 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Ajitesh1405&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Ajitesh1405&show_icons=true&theme=tokyonight&count_private=false"/>
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ajitesh1405&layout=compact&theme=tokyonight&langs_count=8"/>
 </p>
 
